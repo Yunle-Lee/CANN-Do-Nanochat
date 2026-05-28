@@ -18,7 +18,8 @@
 | **Platform** | Huawei Ascend 910B3 (64GB HBM, 313 TFLOPS BF16), Ascend 910B, 910B2 |
 | **License**  | MIT (same as upstream)               |
 
-![nanochat logo](dev/nanochat.png)
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/f5b4af1d-f334-4012-81e0-bedd31b3875c" />
+
 
 ---
 
